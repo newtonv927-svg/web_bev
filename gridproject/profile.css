@@ -1,0 +1,44 @@
+body {
+    font-family:'poppins',sans-serif;
+    background: linear-gradient;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+
+}
+.profile-card{
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0,2);
+    text-align: center;
+    padding: 30px;
+    width:300px ;
+    transition: transform 0.3s ease;
+
+}
+.profile-card:hover{
+    transform: translateY(-10px);
+
+}
+.name{
+    font-size: 22px;
+    margin-top:15px ;
+    color: #333;
+}
+.title{
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 15px;
+}
+.social-links a{
+    display: inline-block;
+    margin: 0 8px;
+    text-decoration: none;
+    color: #74ebd5;
+    font-weight: bold;
+    transition: colour 0.3s ease;
+
+}
+.social-links a:hover{
+    color: #333;
+}
